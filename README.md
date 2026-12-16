@@ -2,7 +2,7 @@
 
 **B.Tech student in Computer Science and Engineering · IIIT Pune, India**
 
-I work on **full-stack development and applied AI**. At IIIT Pune, I’ve been exploring two questions through code. How can students keep access to past lectures as they move through college? How do you decide which language model should answer a prompt when quality and cost both matter?
+I work on **full-stack development and applied AI**. I’m currently practicing **data structures and algorithms in C++**, with a focus on binary search, graphs and dynamic programming. I’m also learning **machine learning fundamentals** and building neural networks in PyTorch.
 
 [GitHub](https://github.com/AshutoshBunkar?tab=repositories) · [LeetCode](https://leetcode.com/u/Ashutosh_Bunkar/) · [Striver’s A-to-Z progress](https://takeuforward.org/profile/ashutoshbunkar) · [CodeChef](https://www.codechef.com/users/ashu_tosh_7) · [Codeforces](https://codeforces.com/profile/Ashutosh_B)
 
