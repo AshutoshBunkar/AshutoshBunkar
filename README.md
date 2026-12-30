@@ -7,7 +7,7 @@ I work on **full-stack development and applied AI**. I’m currently practicing 
 ## 🌐 Social & Coding Profiles
 
 <p align="left">
-  <a href="https://github.com/AshutoshBunkar"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  
   <a href="https://leetcode.com/u/Ashutosh_Bunkar/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="https://takeuforward.org/profile/ashutoshbunkar"><img src="https://img.shields.io/badge/Take%20U%20Forward-0F766E?style=for-the-badge&logo=bookstack&logoColor=white" alt="Take U Forward" /></a>
   <a href="https://www.codechef.com/users/ashu_tosh_7"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
@@ -80,6 +80,4 @@ I work on **full-stack development and applied AI**. I’m currently practicing 
   <img src="https://streak-stats.demolab.com?user=AshutoshBunkar&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AshutoshBunkar&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
-</p>
+
